@@ -1,6 +1,9 @@
-export function agregarProducto(producto){
-//push
-for(let i=0;i<producto.lenght;i++){
-    producto.push(i)
-}
+import { mostrarInventario } from './mostrarInventario.js';
+export function agregarProducto(arreglo, producto) {
+  arreglo.push(producto);
+
+  console.log(`Producto agregado:${producto}`);
+  console.log(`Inventario Actualizado: `);
+  mostrarInventario(arreglo);
+    
 }
